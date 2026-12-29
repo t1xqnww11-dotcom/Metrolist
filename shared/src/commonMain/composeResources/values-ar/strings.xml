@@ -157,7 +157,7 @@
     <string name="save">احتفظ</string>
     <string name="edit_playlist">عدل قائمة التشغيل</string>
     <string name="edit_playlist_cover">تعديل غلاف قائمه التشغيل</string>
-    <string name="playlist_cover_local">حصرياً على Metrolist</string>
+    <string name="playlist_cover_local">حصرياً على MikuFlow</string>
     <string name="playlist_cover_local_description">غيّر الغلاف على هذا الجهاز دون تغيير YouTube Music.</string>
     <string name="playlist_cover_youtube">المزامنة مع YouTube Music</string>
     <string name="edit_playlist_cover_note">لتغيير غلاف قائمة التشغيل، يلزم ربط حسابك برقم هاتف وتأكيده على YouTube Music</string>
@@ -266,8 +266,8 @@
     <string name="auto_load_more">تحميل تلقائي لمزيد من الأغاني</string>
     <string name="auto_load_more_desc">إضافة أغاني مشابهة تلقائياً إلى قوائم الراديو والمزيج عند اقترابها من النهاية</string>
     <string name="classic_recommendations">توصيات كلاسيكية</string>
-    <string name="classic_recommendations_desc">أنشئ اختيارات سريعة من سجل استماعك، وشغّل قائمة «التالي» الخاصة بك على يوتيوب بترتيبها، مثل Metrolist 13</string>
-    <string name="classic_recommendations_desc_desktop">شغّل قائمة «التالي» الخاصة بك على يوتيوب بترتيبها، مثل Metrolist 13</string>
+    <string name="classic_recommendations_desc">أنشئ اختيارات سريعة من سجل استماعك، وشغّل قائمة «التالي» الخاصة بك على يوتيوب بترتيبها، مثل MikuFlow 13</string>
+    <string name="classic_recommendations_desc_desktop">شغّل قائمة «التالي» الخاصة بك على يوتيوب بترتيبها، مثل MikuFlow 13</string>
     <string name="skip_silence">تخطي الصمت</string>
     <string name="audio_normalization">تسوية الصوت</string>
     <string name="auto_skip_next_on_error">انتقل تلقائيًا إلى الأغنية التالية عند حدوث خطأ</string>
@@ -391,7 +391,7 @@
     <string name="open_github_profile">فتح ملف GitHub</string>
     <string name="sponsor_developer">دعم المطوّر</string>
     <string name="support_prompt_title">هل تستمتع بالتطبيق؟</string>
-    <string name="support_prompt_message">ادعم تطوير Metrolist بدعم المطوّرين القائمين عليه. اضغط على أحدهم لفتح صفحة دعمه.</string>
+    <string name="support_prompt_message">ادعم تطوير MikuFlow بدعم المطوّرين القائمين عليه. اضغط على أحدهم لفتح صفحة دعمه.</string>
     <string name="support_prompt_never_show">لا تُظهر هذا مرة أخرى</string>
     <string name="credits_license_name">الرخصة</string>
     <string name="credits_license_desc">Metrolist مرخّص بموجب GPL-3.0</string>
@@ -401,18 +401,18 @@
     <string name="devmode_already_active" translatable="true">وضع المطوّر مفعّل بالفعل</string>
     <!-- Discord Settings -->
     <string name="discord_enable_rich_presence">حضور Discord الغنيّ</string>
-    <string name="discord_listen_to_metrolist">استمع إلى Metrolist</string>
+    <string name="discord_listen_to_metrolist">استمع إلى MikuFlow</string>
     <string name="discord_login_description">اربط حسابك في Discord</string>
     <string name="discord_rich_presence">الحضور الغنيّ</string>
     <string name="discord_state">الحالة</string>
     <string name="discord_button1_text_default">استمع على YouTube Music</string>
-    <string name="discord_button2_text_default">زيارة Metrolist</string>
+    <string name="discord_button2_text_default">زيارة MikuFlow</string>
     <string name="discord_status_authorizing">جارٍ التصريح…</string>
     <string name="discord_status_not_initialized">غير مهيّأ</string>
     <string name="discord_status_authorized">مصرّح به</string>
     <string name="discord_activity_sharing_hint">إن لم يتمكّن الآخرون من رؤية موسيقاك، فتحقّق من «مشاركة نشاطي» في إعدادات Discord لهذا الحساب.</string>
     <string name="discord_error_denied">رُفض التصريح من Discord.</string>
-    <string name="discord_error_connection_failed">تعذّر الاتصال بـ Discord. سيعيد Metrolist المحاولة تلقائيًا.</string>
+    <string name="discord_error_connection_failed">تعذّر الاتصال بـ Discord. سيعيد MikuFlow المحاولة تلقائيًا.</string>
     <string name="discord_error_no_browser">لا يوجد تطبيق متاح لفتح تصريح Discord.</string>
     <string name="discord_browsing">يتصفّح</string>
     <string name="discord_error_token_exchange_failed">فشل تبادل الرمز. حاول مرة أخرى.</string>
@@ -455,8 +455,8 @@
     <string name="settings_application_about">التطبيق وحول</string>
     <string name="settings_open_supported_links_title">فتح الروابط المدعومة</string>
     <string name="settings_updates_title">التحديثات</string>
-    <string name="settings_updates_available_description">يتوفّر تحديث جديد لـ Metrolist</string>
-    <string name="settings_about_title">حول Metrolist</string>
+    <string name="settings_updates_available_description">يتوفّر تحديث جديد لـ MikuFlow</string>
+    <string name="settings_about_title">حول MikuFlow</string>
     <string name="metro_easter_egg_enabled">🚇 مرحبًا بك في المترو! احترس من الفجوة.</string>
     <string name="metro_easter_egg_disabled">وضع المترو متوقف</string>
     <string name="metro_easter_egg_title">وضع المترو</string>
@@ -500,7 +500,7 @@
     <string name="automatic_backup_daily">يوميًا</string>
     <string name="automatic_backup_weekly">أسبوعيًا</string>
     <string name="automatic_backup_monthly">شهريًا</string>
-    <string name="automatic_backup_location">تبقى النسخ الاحتياطية على هذا الجهاز. قد تؤجّلها أنظمة التشغيل المحمولة. تعمل نسخ سطح المكتب أثناء فتح Metrolist.</string>
+    <string name="automatic_backup_location">تبقى النسخ الاحتياطية على هذا الجهاز. قد تؤجّلها أنظمة التشغيل المحمولة. تعمل نسخ سطح المكتب أثناء فتح MikuFlow.</string>
     <string name="automatic_backup_restore">استعادة نسخة احتياطية تلقائية</string>
     <string name="automatic_backup_restore_empty">لا توجد نسخ احتياطية تلقائية متاحة.</string>
     <string name="automatic_backup_restore_desc">اختر نسخة احتياطية تلقائية محفوظة لاستعادتها.</string>
@@ -540,11 +540,11 @@
     <string name="player_actions_at_bottom">إجراءات المشغّل في الأسفل</string>
     <string name="player_actions_at_bottom_description">انقل الطي والبث إلى الأجهزة والفيديو إلى أدوات التحكم السفلية، في متناول إبهامك</string>
     <!-- Settings: Updates -->
-    <string name="updates_installing_prompt_description">أكّد مطالبة تحديث النظام إن ظهرت. سيُغلق Metrolist لفترة وجيزة أثناء تطبيق Android للتحديث.</string>
+    <string name="updates_installing_prompt_description">أكّد مطالبة تحديث النظام إن ظهرت. سيُغلق MikuFlow لفترة وجيزة أثناء تطبيق Android للتحديث.</string>
     <string name="updates_install_prompt_notification_title">التحديث جاهز للتثبيت</string>
     <string name="updates_install_prompt_notification_text">اضغط لتأكيد مطالبة تحديث Android</string>
     <string name="updates_install_failed_title">تعذّر تثبيت التحديث</string>
-    <string name="updates_install_failed_notification_title">فشل تحديث Metrolist</string>
+    <string name="updates_install_failed_notification_title">فشل تحديث MikuFlow</string>
     <string name="updates_install_failed_notification_text">اضغط لعرض تفاصيل التحديث والمحاولة مرة أخرى</string>
     <string name="updates_install_status_blocked">حُجب التثبيت بواسطة النظام أو إعدادات أمان الجهاز.</string>
     <string name="updates_install_status_conflict">تتعارض الحزمة المنزّلة مع التطبيق المثبّت حاليًا.</string>
@@ -635,10 +635,10 @@
     <string name="onboarding_welcome_description">اضبط الخصوصية وأذونات النظام قبل الاستماع للمرة الأولى.</string>
     <string name="onboarding_welcome_privacy_description">اضبط تفضيلات الخصوصية قبل الاستماع لأول مرة.</string>
     <string name="onboarding_migration_title">مكتبتك من الإصدار 13 موجودة هنا</string>
-    <string name="onboarding_migration_description">عثرنا على قاعدة بيانات مستقلة لـ Metrolist. انقل قوائم الأغاني وسجل الاستماع والأغاني المفضلة وبيانات المكتبة في مكانها. يمكنك استعادة قاعدة البيانات الأصلية إذا فشل النقل.</string>
+    <string name="onboarding_migration_description">عثرنا على قاعدة بيانات مستقلة لـ MikuFlow. انقل قوائم الأغاني وسجل الاستماع والأغاني المفضلة وبيانات المكتبة في مكانها. يمكنك استعادة قاعدة البيانات الأصلية إذا فشل النقل.</string>
     <string name="onboarding_migration_complete_title">تم نقل حسابك</string>
-    <string name="onboarding_migration_complete_description">حسابك وقوائم الأغاني وسجل الاستماع والأغاني المفضلة وبيانات مكتبتك جاهزة في هذا الإصدار من Metrolist.</string>
-    <string name="onboarding_crash_reports_title">ساعد في تحسين Metrolist</string>
+    <string name="onboarding_migration_complete_description">حسابك وقوائم الأغاني وسجل الاستماع والأغاني المفضلة وبيانات مكتبتك جاهزة في هذا الإصدار من MikuFlow.</string>
+    <string name="onboarding_crash_reports_title">ساعد في تحسين MikuFlow</string>
     <string name="onboarding_crash_reports_description">شارك بيانات تشخيصية اختيارية عبر Sentry لمساعدتنا في العثور على المشكلات وإصلاحها. يمكنك تغيير ذلك في أي وقت من الإعدادات.</string>
     <string name="onboarding_notifications_title">السماح بالإشعارات</string>
     <string name="onboarding_notifications_description">فعّل التنبيهات للتشغيل والتنزيلات.</string>
@@ -654,7 +654,7 @@
     <string name="onboarding_finish_title">كل شيء جاهز</string>
     <string name="onboarding_finish_description">اكتمل الإعداد. ابدأ الاستماع، أو انقل حسابك وبياناتك أولًا.</string>
     <string name="onboarding_restore_backup">استعادة من نسخة احتياطية</string>
-    <string name="onboarding_settings_hint">افتح الإعدادات من القائمة في أعلى اليمين لتخصيص Metrolist.</string>
+    <string name="onboarding_settings_hint">افتح الإعدادات من القائمة في أعلى اليمين لتخصيص MikuFlow.</string>
     <string name="onboarding_no_saved_accounts">لم يُعثر على حسابات مرتبطة.</string>
     <string name="onboarding_account_picture">صورة الملف الشخصي لـ %1$s</string>
     <!-- Discord Rich Presence (Gateway) -->
@@ -679,7 +679,7 @@
     <!-- Desktop: library -->
     <!-- Desktop: Listen Together -->
     <!-- Desktop: onboarding -->
-    <string name="onboarding_backup_picker_title">استعادة نسخة Metrolist الاحتياطية</string>
+    <string name="onboarding_backup_picker_title">استعادة نسخة MikuFlow الاحتياطية</string>
     <string name="onboarding_backup_picker_error">تعذر فتح أداة اختيار النسخة الاحتياطية: %1$s</string>
     <string name="onboarding_backup_restore_failed">فشلت الاستعادة: %1$s</string>
     <!-- Desktop: misc -->
@@ -802,7 +802,7 @@
     <string name="onboarding_continue_without_migration">المتابعة بمكتبة فارغة</string>
     <string name="onboarding_migration_recovery_description">يمكنك المحاولة مجددًا أو المتابعة بمكتبة فارغة. ستبقى نسخة استرداد من قاعدة بياناتك الأصلية على هذا الجهاز. يمكنك استعادة نسخة احتياطية بعد الإعداد.</string>
     <string name="onboarding_migration_failed">تعذر تجهيز مكتبتك. تم الاحتفاظ ببياناتك الأصلية.</string>
-    <string name="onboarding_library_migrated_description">قوائم التشغيل وسجل الاستماع والأغاني المفضلة وبيانات مكتبتك جاهزة في هذا الإصدار من Metrolist.</string>
+    <string name="onboarding_library_migrated_description">قوائم التشغيل وسجل الاستماع والأغاني المفضلة وبيانات مكتبتك جاهزة في هذا الإصدار من MikuFlow.</string>
     <string name="onboarding_notifications_denied">الإشعارات معطّلة. يمكنك تفعيلها لاحقًا في إعدادات التطبيق على Android، أو اختيار «لا» للمتابعة.</string>
     <string name="mini_player_video_prerequisite">فعّل «تشغيل مقاطع الفيديو الموسيقية» في إعدادات التشغيل أولًا</string>
     <string name="download_folder_access_failed">تعذر حفظ إذن الوصول إلى هذا المجلد. اختر مجلدًا يسمح بالقراءة والكتابة.</string>
@@ -827,9 +827,9 @@
     <string name="updates_notification_settings">إعدادات إشعارات Android</string>
     <string name="widget_recognizer_open_result">فتح الأغنية التي تم التعرّف عليها</string>
     <string name="statistics_load_failed">تعذر تحديث الإحصاءات. حاول مجددًا.</string>
-    <string name="desktop_platform_unsupported">نظام التشغيل هذا غير مدعوم في Metrolist. استخدم Windows 10 أو أحدث، أو macOS، أو توزيعة Linux غير Omarchy.</string>
+    <string name="desktop_platform_unsupported">نظام التشغيل هذا غير مدعوم في MikuFlow. استخدم Windows 10 أو أحدث، أو macOS، أو توزيعة Linux غير Omarchy.</string>
     <string name="shortcut_toggle_expanded">تبديل توسيع المشغّل</string>
-    <string name="desktop_display_unavailable">تعذر على Metrolist الاتصال بشاشة X لهذه الجلسة. شغّله من جلسة سطح المكتب مع ضبط المتغير DISPLAY.</string>
+    <string name="desktop_display_unavailable">تعذر على MikuFlow الاتصال بشاشة X لهذه الجلسة. شغّله من جلسة سطح المكتب مع ضبط المتغير DISPLAY.</string>
     <string name="webkit_install_hint">يتطلب تسجيل الدخول المضمّن WebKitGTK 4.1 (%1$s). ثبّته باستخدام مدير حزم النظام.</string>
     <string name="webkit_install_command">ثبّته باستخدام:\n%1$s</string>
     <string name="webkit_appimage_hint">تستخدم إصدارات AppImage أيضًا مكتبات WebKitGTK في النظام لتسجيل الدخول.</string>
@@ -842,7 +842,7 @@
     <string name="video_stats_latency_value">%1$s مللي ثانية</string>
     <string name="video_stats_media_stream_value">%1$s / %2$s ميغابايت (%3$s%)</string>
     <string name="video_stats_position_volume_value">%1$s | مستوى الصوت: %2$s</string>
-    <string name="download_folder_unavailable">تعذر استخدام هذا المجلد. اختر مجلدًا قابلًا للكتابة يسمح النظام أو بيئة العزل لتطبيق Metrolist بالوصول إليه.</string>
+    <string name="download_folder_unavailable">تعذر استخدام هذا المجلد. اختر مجلدًا قابلًا للكتابة يسمح النظام أو بيئة العزل لتطبيق MikuFlow بالوصول إليه.</string>
     <string name="window_maximize">تكبير</string>
     <string name="window_restore">استعادة حجم النافذة</string>
     <string name="equalizer_stream_unavailable">موازن الصوت والتضخيم المسبق غير متاحين لهذا البث. تُطبّق التغييرات عند تشغيل مقطع مدعوم.</string>
@@ -860,7 +860,7 @@
     <string name="queue_youtube_history_paused_desc">استأنف تسجيل سجل الاستماع لحفظ مرات التشغيل أثناء عدم الاتصال ومزامنتها لاحقًا</string>
     <string name="search_online_failed">تعذر البحث عبر الإنترنت. تحقّق من اتصالك وحاول مجددًا.</string>
     <string name="search_load_more_failed">تعذر تحميل المزيد من النتائج.</string>
-    <string name="discord_error_gateway_configuration">رفض Discord إعدادات الاتصال. حدّث Metrolist قبل المحاولة مجددًا.</string>
+    <string name="discord_error_gateway_configuration">رفض Discord إعدادات الاتصال. حدّث MikuFlow قبل المحاولة مجددًا.</string>
     <string name="discord_preview_buttons_adjusted">يختصر Discord تسميات الأزرار الطويلة ويستبعد الأزرار ذات الروابط الطويلة جدًا. تعرض هذه المعاينة الأزرار التي ستُرسل.</string>
     <string name="discord_presence_status_warning">ترسل حالة النشاط المفصّلة حالة «متصل» إلى Discord. قد تتجاوز حالتي «مخفي» أو «عدم الإزعاج»، حتى عند توقف التشغيل.</string>
     <string name="discord_refresh_queued">تمت إضافة تحديث حالة النشاط إلى قائمة الانتظار.</string>
@@ -895,8 +895,8 @@
     <string name="theme_color_rose">وردي</string>
     <string name="theme_color_red">أحمر</string>
     <string name="theme_color_gold">ذهبي</string>
-    <string name="backup_unsupported_format">تنسيق هذه النسخة الاحتياطية غير مدعوم في هذا الإصدار من Metrolist.</string>
-    <string name="backup_unsupported_database">إصدار قاعدة البيانات في هذه النسخة الاحتياطية غير مدعوم في هذا الإصدار من Metrolist.</string>
+    <string name="backup_unsupported_format">تنسيق هذه النسخة الاحتياطية غير مدعوم في هذا الإصدار من MikuFlow.</string>
+    <string name="backup_unsupported_database">إصدار قاعدة البيانات في هذه النسخة الاحتياطية غير مدعوم في هذا الإصدار من MikuFlow.</string>
     <string name="backup_too_large">تتجاوز النسخة الاحتياطية الحد المسموح للحجم أو عدد الإدخالات.</string>
     <string name="backup_invalid_data">تعذرت قراءة النسخة الاحتياطية أو التحقّق من صحتها. قد تكون تالفة أو تحتوي على بيانات غير مدعومة.</string>
     <string name="search_history_removal_failed">تعذر مسح سجل البحث في الحساب. حاول مجددًا عند الاتصال.</string>
@@ -909,7 +909,7 @@
     <string name="settings_appearance_overview">المظهر والخطوط وشكل المشغل</string>
     <string name="settings_android_auto_overview">قوائم التشغيل في السيارة ووجهة الإضافة السريعة</string>
     <string name="settings_about_overview">المساهمون وروابط المجتمع والتراخيص</string>
-    <string name="settings_supported_links_overview">اختر روابط YouTube التي تُفتح في Metrolist</string>
+    <string name="settings_supported_links_overview">اختر روابط YouTube التي تُفتح في MikuFlow</string>
     <string name="settings_equalizer_overview">إعدادات الصوت المسبقة ونطاقات التردد وملفات الضبط</string>
     <string name="settings_fonts_overview">اختيار الخطوط واستيرادها</string>
     <string name="settings_artwork_overview">الأغلفة المتحركة ومصادر الصور وجودة الفيديو</string>
@@ -924,7 +924,7 @@
     <string name="settings_listen_together_overview">الخادم وطلبات الانضمام واقتراحات الأغاني</string>
     <string name="settings_device_connect_overview">الأجهزة القريبة والاقتران والتشغيل عن بُعد</string>
     <string name="settings_release_overview">ملاحظات الإصدار وخيارات التثبيت</string>
-    <string name="settings_notification_access_summary">اختر الإشعارات التي يسمح بها Android لتطبيق Metrolist</string>
+    <string name="settings_notification_access_summary">اختر الإشعارات التي يسمح بها Android لتطبيق MikuFlow</string>
     <string name="settings_crash_reports_summary">اقرأ تقارير الأعطال المحفوظة وشاركها</string>
     <string name="settings_content_language_summary">لغة البحث والتوصيات في YouTube Music</string>
     <string name="settings_content_country_summary">منطقة قوائم الأغاني الرائجة والتوصيات في YouTube Music</string>
@@ -943,7 +943,7 @@
     <string name="settings_mini_player_progress_summary">أظهر تقدم التشغيل حول غلاف المشغل المصغر</string>
     <string name="settings_normalization_summary">وازن مستوى الصوت بين الأغاني لتجنب الفروق الكبيرة</string>
     <string name="settings_loudness_target_summary">حدد مستوى الصوت المستهدف عند تفعيل تسوية الصوت</string>
-    <string name="settings_stop_on_close_summary">أوقف التشغيل عند إزالة Metrolist من التطبيقات الأخيرة</string>
+    <string name="settings_stop_on_close_summary">أوقف التشغيل عند إزالة MikuFlow من التطبيقات الأخيرة</string>
     <string name="settings_screen_awake_summary">اختر ما إذا كان المشغل أو كلمات الأغاني يبقيان الشاشة مضاءة</string>
     <string name="settings_translation_mode_summary">ترجم الكلمات أو اكتب نطقها بأحرف نظام الكتابة المستهدف</string>
     <string name="settings_translation_provider_summary">اختر الخدمة التي تترجم كلمات الأغاني</string>
@@ -961,7 +961,7 @@
     <string name="settings_reset_download_folder_summary">استخدم المجلد الافتراضي للأغاني المنزّلة</string>
     <string name="settings_diagnostic_logs_summary">اقرأ سجل تشخيص التطبيق وانسخه</string>
     <string name="settings_log_directory_summary">تصفح ملفات السجل المحفوظة في مدير الملفات</string>
-    <string name="settings_check_releases_summary">ابحث عن إصدار أحدث من Metrolist على GitHub</string>
+    <string name="settings_check_releases_summary">ابحث عن إصدار أحدث من MikuFlow على GitHub</string>
     <string name="settings_share_apk_summary">شارك حزمة التطبيق المثبت كملف</string>
     <string name="settings_system_font_summary">استخدم الخط الذي يوفره نظام التشغيل</string>
     <string name="settings_thumbnail_shape_summary">اختر شكل الأغلفة في المشغل الموسع</string>
@@ -976,7 +976,7 @@
     <string name="discord_preview_edit_hint">اضغط على سطر في المعاينة لتعديله</string>
     <string name="discord_time_left">متبقي %1$s</string>
     <!-- Raw template tokens are not translated: the same text is inserted into the template. -->
-    <string name="wrapped">Metrolist Wrapped</string>
+    <string name="wrapped">MikuFlow Wrapped</string>
     <string name="wrapped_short">Wrapped</string>
     <string name="wrapped_cover_heading">لقد ضغطت تشغيل.</string>
     <string name="wrapped_time_heading">وقت أقضيته جيدًا</string>
@@ -1014,8 +1014,8 @@
     <string name="car_lights_enable">تفعيل أضواء السيارة</string>
     <string name="car_lights_enable_description">أرسل ألوان السمة إلى أضواء سيارتك عبر Bluetooth</string>
     <string name="car_lights_auto_connect">الاتصال التلقائي</string>
-    <string name="car_lights_auto_connect_description">اتصل بالأضواء المحفوظة ضمن النطاق أثناء تشغيل Metrolist</string>
-    <string name="car_lights_auto_connect_description_legacy">اتصل أثناء فتح Metrolist أو التشغيل. يقيّد Android 10 و11 الفحص في الخلفية.</string>
+    <string name="car_lights_auto_connect_description">اتصل بالأضواء المحفوظة ضمن النطاق أثناء تشغيل MikuFlow</string>
+    <string name="car_lights_auto_connect_description_legacy">اتصل أثناء فتح MikuFlow أو التشغيل. يقيّد Android 10 و11 الفحص في الخلفية.</string>
     <string name="car_lights_zone_all">لون الضوء</string>
     <string name="car_lights_status_off">غير متصل</string>
     <string name="car_lights_status_waiting">بانتظار %1$s</string>
