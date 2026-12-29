@@ -1,0 +1,58 @@
+name: Build APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: recursive
+
+      # One fixed signing key, so a new APK installs over the previous one
+      - name: Set up signing
+        env:
+          KEY: ${{ secrets.APK_SIGNING_KEY }}
+        run: |
+          if [ -z "$KEY" ]; then
+            echo "::error::Add the APK_SIGNING_KEY secret first"
+            exit 1
+          fi
+          echo "$KEY" | base64 --decode > "$RUNNER_TEMP/signing.jks"
+          echo "KEYSTORE_PATH=$RUNNER_TEMP/signing.jks" >> "$GITHUB_ENV"
+
+      - uses: ./.github/actions/prepare-ci-gradle
+        with:
+          cache-scope: build-apk
+          persist-configuration-cache: 'false'
+
+      # The foss variant needs no API secrets and has no updater that would fetch upstream Metrolist
+      - name: Build
+        env:
+          KEYSTORE_PASSWORD: android
+          KEY_ALIAS: spotube
+          KEY_PASSWORD: android
+        run: |
+          ./gradlew :androidApp:assembleFossRelease -x :androidApp:lintVitalFossRelease \
+            --no-configuration-cache --no-daemon \
+            "-Dorg.gradle.jvmargs=-Xmx8g -XX:MaxMetaspaceSize=1g -Dfile.encoding=UTF-8"
+
+      - name: Publish to Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          dir=androidApp/build/outputs/apk/foss/release
+          ls "$dir"
+          rm -rf dist && mkdir dist
+          cp "$dir"/*.apk dist/mikuflow.apk
+          gh release create "build-$GITHUB_RUN_NUMBER" dist/mikuflow.apk \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "MikuFlow build $GITHUB_RUN_NUMBER" --notes "Release build" --latest
